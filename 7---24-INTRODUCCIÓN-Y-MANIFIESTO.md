@@ -6,4 +6,4 @@
 
 **Preguntas de comprensión**
 
-**Enlaces de interés de la página **
+**Enlaces de interés de la página**
