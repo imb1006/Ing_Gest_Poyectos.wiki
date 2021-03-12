@@ -7,8 +7,9 @@ Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad
 * Naiara Rodríguez
 * Nuria Martínez
 * Lucía Vítores
-* Vera García
-* Inés Martos
+* Vera García - (@)
+* Inés Martos - (@imb1006)
+* Irene Gamazo - (@ireneGamazo)
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
@@ -27,11 +28,3 @@ Libro: SCRUM y XP desde las trincheras
 
 Agile Alliance
 
-Maider Murugarren
-Sara González
-Beatriz Amo
-Naiara Rodríguez
-Nuria Martínez
-Lucía Vítores
-Vera García
-Inés Martos
