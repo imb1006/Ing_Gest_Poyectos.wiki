@@ -4,6 +4,13 @@ Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
+### Resumen de contenidos
+### Glosario de términos
+### Diagrama conceptual
+### Diagrama conceptual
+### Preguntas de comprensión
+### Enlaces de interés de la página Agile Alliance
+
 Nuestras principales fuentes bibliográficas son:
 
 Libro: SRUM Master
