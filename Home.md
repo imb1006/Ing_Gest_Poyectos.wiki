@@ -2,23 +2,17 @@ Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad
 
 **Nombre de los participantes y referencia al usuario de Github**
 * Maider Murugarren - (@mmi1006)
-* Sara González - ()
+* Sara González - (@sgd1006)
 * Beatriz Amo - (@beatrizamonestares)
-* Naiara Rodríguez
-* Nuria Martínez
-* Lucía Vítores
-* Vera García - (@)
+* Naiara Rodríguez - (@NaiaraGadea)
+* Nuria Martínez - (@NuriaMartinez)
+* Lucía Vítores - (@LuciaVitores)
+* Vera García - (@VeraGD)
 * Inés Martos - (@imb1006)
 * Irene Gamazo - (@ireneGamazo)
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
-### Resumen de contenidos
-### Glosario de términos
-### Diagrama conceptual
-### Diagrama conceptual
-### Preguntas de comprensión
-### Enlaces de interés de la página Agile Alliance
 
 Nuestras principales fuentes bibliográficas son:
 
