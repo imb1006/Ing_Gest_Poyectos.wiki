@@ -2,7 +2,7 @@ Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad
 
 **Nombre de los participantes y referencia al usuario de Github**
 * Maider Murugarren - (@mmi1006)
-* Sara González - (@sgd1006)
+* Sara González - (@sgb1006)
 * Beatriz Amo - (@beatrizamonestares)
 * Naiara Rodríguez - (@NaiaraGadea)
 * Nuria Martínez - (@NuriaMartinez)
