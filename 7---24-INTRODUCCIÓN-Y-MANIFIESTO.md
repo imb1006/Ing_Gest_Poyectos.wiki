@@ -13,6 +13,7 @@ La aparición de los diferentes modelos de gestión de proyectos como la gestió
 * Desarrollo, de forma completa o incremental.
 * Trabajo, secuencial o concurrente.
 * Conocimiento, ubicado en una producción basada en procesos o en personas.
+
 La gestión predictiva tiene como propósito proporcionar resultados predecibles sin exceder plazos ni recursos predeterminados; mientras que en la evolutiva prevalecerá la entrega rápida de un producto viable que incrementará su valor a través de la ingeniería concurrente basada en procesos, o de la agilidad basada en personas.
 
 
