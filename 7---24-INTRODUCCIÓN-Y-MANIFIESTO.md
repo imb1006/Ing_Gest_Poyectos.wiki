@@ -6,7 +6,14 @@ De la aplicación de la ingeniería de procesos surge ingeniería del software e
 * individuos y su interacción sobre procesos y herramientas
 * software funcional sobre documentación exhaustiva
 * colaboración con el cliente sobre la negociación contractual
-* respuestas al cambio sobre el seguimiento de un plan
+* respuestas al cambio sobre el seguimiento de un plan <br>
+
+En concreto trataremos con Scrum, un modelo de desarrollo ágil caracterizado por equipos autónomos y autogestionados, estrategia de desarrollo incremental, calidad del producto basada en el conocimiento de las personas, y solapamiento de las fases del desarrollo. Scrum evoluciona y se redefine gracias a la participación de la comunidad de profesionales.<br>
+La aparición de los diferentes modelos de gestión de proyectos como la gestión predictiva y la evolutiva, se ha basado en tres conceptos fundamentales:
+* Desarrollo, de forma completa o incremental.
+* Trabajo, secuencial o concurrente.
+* Conocimiento, ubicado en una producción basada en procesos o en personas.
+La gestión predictiva tiene como propósito proporcionar resultados predecibles sin exceder plazos ni recursos predeterminados; mientras que en la evolutiva prevalecerá la entrega rápida de un producto viable que incrementará su valor a través de la ingeniería concurrente basada en procesos, o de la agilidad basada en personas.
 
 
 
