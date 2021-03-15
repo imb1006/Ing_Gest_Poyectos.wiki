@@ -28,6 +28,6 @@ contractual.»
 En Japón en los años 80, dos investigadores le dieron una dimensión polisémica al término. Identificaron una nueva forma de desarrollo en las empresas de manufactura industrial que estaban obteniendo los mejores resultados de innovación y tiempo de salida al mercado. Y compararon su forma de trabajo en equipos autorganizados con el avance de formación de los jugadores de rugby, de ahí proviene el término.
 ### **Enlaces de interés de la página**
 
-
+* [Manifiesto ágil](https://www.agilealliance.org/agile101/the-agile-manifesto/)
 
 
