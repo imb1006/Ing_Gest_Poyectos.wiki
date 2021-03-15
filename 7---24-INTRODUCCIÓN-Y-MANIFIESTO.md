@@ -23,7 +23,9 @@ La gestión predictiva tiene como propósito proporcionar resultados predecibles
 ### **Diagrama conceptual**
 
 ### **Preguntas de comprensión**
-* **¿Cuáles son los cuatro postulados sobre los que se asienta el Manifiesto Ágil?**
+* **¿Por qué surge el Manifiesto Ágil?**<br>
+Había un sentimiento critico de los modelos de producción basados en procesos entre varios profesionales del software, estos se reunieron en 2001 convocados por Kent Beck, en esa reunión discutieron sobre los procesos empleados por los equipos de programación. Allí se definieron los nuevos métodos alternativos de las metodologías formales (consideradas pesadas y rígidas por sus normas y su dependencia a planificaciones previas al desarrollo), a estos términos se les llamó «métodos ágiles». En esa reunión se asumieron los 4 postulados del Manifiesto Ágil y se establecieron los 12 principios.
+* **¿Cuáles son los 12 principios del Manifiesto Ágil?**
    * «Valoramos más a los individuos y su interacción que a los procesos y
 las herramientas.»
    * «Valoramos más el software que funciona, por encima de la
@@ -34,6 +36,9 @@ contractual.»
 
 * **¿Cuál es el origen de scrum?** <br>
 En Japón en los años 80, dos investigadores le dieron una dimensión polisémica al término. Identificaron una nueva forma de desarrollo en las empresas de manufactura industrial que estaban obteniendo los mejores resultados de innovación y tiempo de salida al mercado. Y compararon su forma de trabajo en equipos autorganizados con el avance de formación de los jugadores de rugby, de ahí proviene el término.
+
+* **¿Es lo mismo Scrum que el Manifiesto Ágil?**<br>
+NO, pero sí que se encuentran muy relacionados, el desarrollo ágil es el propio desarrollo de productos de software, mientras que Scrum es un enfoque del desarrollo ágil, por ello comparten características y suelen ser confundidos como si fuera uno solo, algunas de las características  de Scrum que nos permite ver su relación son que Scrum utiliza desarrollo incremental, solapa las diferentes fases del desarrollo, basa la calidad del resultado en la motivación, conocimiento y creatividad de las personas y se trabaja en equipos autónomos y autogestionados, compartiendo conocimiento y aprendiendo entre ellos.
 ### **Enlaces de interés de la página**
 
 * [Manifiesto ágil](https://www.agilealliance.org/agile101/the-agile-manifesto/)
