@@ -30,6 +30,7 @@ Agile Alliance
 
 
 •	GLOSARIO:
+(solo es un esquema de algunos de los conceptos más importantes, no esta terminado 0 drama)
 
 •	Gestión de proyectos predictiva: ingeniería de procesos
 •	Gestión ágil
