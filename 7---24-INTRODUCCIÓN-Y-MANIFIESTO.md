@@ -28,6 +28,7 @@ La gestión predictiva tiene como propósito proporcionar resultados predecibles
 
 ### **Diagrama conceptual**
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/diagrama.PNG)
+![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/2021-03-16%20(2).png)
 
 ### **Preguntas de comprensión**
 * **¿Por qué surge el Manifiesto Ágil?**<br>
