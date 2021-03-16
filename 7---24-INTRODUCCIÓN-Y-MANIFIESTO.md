@@ -43,6 +43,10 @@ https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=d
 
 * **¿Cuál es el origen de scrum?** <br>
 > En Japón en los años 80, dos investigadores le dieron una dimensión polisémica al término. Identificaron una nueva forma de desarrollo en las empresas de manufactura industrial que estaban obteniendo los mejores resultados de innovación y tiempo de salida al mercado. Y compararon su forma de trabajo en equipos autoorganizados con el avance de formación de los jugadores de rugby, de ahí proviene el término.
+* **¿En qué dos formas se pueden trabajar?** <br>
+     * SECUENCIAL (cascada): Tiene como objetivo ofrecer resultados predecibles. El cual divide el trabajo en fases, una fase nueva se comienza cuando la anterior se termina. Y se desarrollará el producto previsto son exceder el plazo ni los recursos acordados. 
+     * CONCURRENTE: Tiene como objetivo entregar lo antes posible el producto e incrementar su valor de forma continua. Emplea una estrategia de manera que se solapan en el tiempo distintas fases y desarrollo incremental. Llevando un ritmo de iteraciones breves y cíclicas o un flujo de desarrollo constante. Puede llevarse a cabo con producción basada en procesos (ingeniería concurrente) o con producción basada en personas (agilidad).
+
 
 * **¿Es lo mismo Scrum que el Manifiesto Ágil?**<br>
 > NO, pero sí que se encuentran muy relacionados, el desarrollo ágil es el propio desarrollo de productos de software, mientras que Scrum es un enfoque del desarrollo ágil, por ello comparten características y suelen ser confundidos como si fuera uno solo, algunas de las características  de Scrum que nos permite ver su relación son que Scrum utiliza desarrollo incremental, solapa las diferentes fases del desarrollo, basa la calidad del resultado en la motivación, conocimiento y creatividad de las personas y se trabaja en equipos autónomos y autogestionados, compartiendo conocimiento y aprendiendo entre ellos.
