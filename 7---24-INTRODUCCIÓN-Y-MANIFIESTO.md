@@ -19,12 +19,11 @@ La gestión predictiva tiene como propósito proporcionar resultados predecibles
 
 
 ### **Glosario de términos**
-* Ultranza: Que algo se hace con decisión y total convencimiento, sin detenerse ante los obstáculos ni ceder ante las dificultades.
-* Feedback: retroalimentación, mecanismo por el cual una parte de la salida de un sistema se redirige a la entrada.
-* OOPSLA: Conferencia anual de programación orientada a objetos, sistemas, lenguajes y aplicaciones.
-* Pregaming: fase que consiste en conceptualizar y analizar el desarrollo del diseño que especifica los patrones de proceso de las unidades de trabajo llamadas sprints. 
-* Gaming: consiste en hacer reuniones diarias durante 2-3 semanas entre todos los miembros del equipo.
-* Postgaming: entrega del software al cliente para que la funcionalidad que se ha implementado pueda ser demostrada y evaluada por el propietario del producto y las partes interesadas, además de la preparación para la liberación, incluida la documentación final, pruebas por etapas previas al lanzamiento y liberación.
+* Feedback: retroalimentación, mecanismo por el cual una parte de la salida de un sistema se redirige a la entrada. _(Pag. 13)_
+* OOPSLA: Conferencia anual de programación orientada a objetos, sistemas, lenguajes y aplicaciones. _(Pag. 17)_
+* Pregaming: fase que consiste en conceptualizar y analizar el desarrollo del diseño que especifica los patrones de proceso de las unidades de trabajo llamadas sprints. _(Pag. 17)_
+* Gaming: consiste en hacer reuniones diarias durante 2-3 semanas entre todos los miembros del equipo. _(Pag. 17)_
+* Postgaming: entrega del software al cliente para que la funcionalidad que se ha implementado pueda ser demostrada y evaluada por el propietario del producto y las partes interesadas, además de la preparación para la liberación, incluida la documentación final, pruebas por etapas previas al lanzamiento y liberación. _(Pag. 17)_
 
 ### **Diagrama conceptual**
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/diagrama.PNG)
