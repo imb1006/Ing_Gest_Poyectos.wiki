@@ -43,3 +43,4 @@ Valores que potencian los resultados de trabajar con principios ágiles:
 ### **Preguntas de comprensión**
 
 ### **Enlaces de interés**
+[Epics](https://www.agilealliance.org/glossary/epic/)
