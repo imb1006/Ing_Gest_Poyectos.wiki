@@ -38,7 +38,7 @@ Valores que potencian los resultados de trabajar con principios ágiles:
 * **TDD (test drive development):** técnica de prueba de errores consistente en desarrollar en primer lugar las pruebas que el código debe pasar y después el código. _(Pág. 67)_
 * **Estimación en la pared:** técnica empleada para estimar y priorizar una lista de historias de usuario, generalmente la pila de producto. Basado en notas adhesivas con las diferentes historias sobre una pared. Los desarrolladores determinan la posición horizontal de cada nota según el tamaño de la historia. El propietario del producto determina la posición vertical en función de la prioridad. _(Pág. 68)_
 * **Diagrama de árbol:** en este diagrama se representa el problema como si fuera el tronco, las raíces son las causas o recursos para poder resolver el problema, y las ramas del árbol representan los posibles resultados de continuar con el problema. _(Pág. 69)_
-* **Diagrama de espina de pez:** o diagrama de Ishkawa o de cola de pescado o de causa efecto o de Grandal. Representa las relaciones causa-efecto que actúan sobre un problema a analizar. Está formado por un eje central que representa el problema, en torno a él se enumeran las causas que expliquen ese problema, esas causas pueden tener subcausas. Se utiliza en gestión de calidad. _(Pág. 69)_
+* **Diagrama de espina de pez:** o diagrama de Ishkawa o de cola de pescado o de causa efecto o de Grandal. Representa las relaciones causa-efecto que actúan sobre un problema a analizar. Está formado por un eje central que representa el problema, en torno a él se enumeran las causas que expliquen ese problema cómo si fueran espinas de un pez, esas causas pueden tener subcausas. Se utiliza en gestión de calidad. _(Pág. 69)_
 
 
 
