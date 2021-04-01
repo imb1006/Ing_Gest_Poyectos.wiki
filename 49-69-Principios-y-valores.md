@@ -45,6 +45,15 @@ Valores que potencian los resultados de trabajar con principios ágiles:
 ### **Diagrama conceptual**
 
 ### **Preguntas de comprensión**
+* **¿Qué son los "puntos de historia"?** <br>
+> Son unidades relativas que representan un valor que solo será relevante para los miembros del equipo. Permiten realizar una estimación de una tarea comparándola con una ya conocida y contrastar la dificultad que la tarea presenta para cada miembro del equipo. Además, permiten estimar la cantidad de trabajo a realizar. 
+* **¿Cómo se determinan los puntos de historia?** <br>
+> Para determinar el número de puntos de historia de un usuario, el equipo debe fijarse en tres aspectos:
+1. Dificultad (esfuerzo necesario para completar una historia según su definición).
+2. Complejidad (depende si es una tarea sencilla o compleja).
+3. Incertidumbre (posibles inconvenientes que no habían sido previstos de antemano).
+* **¿Qué es Kanban?** <br>
+> Es una técnica que permite gestionar visualmente el flujo continuo de avance. Esta técnica permite anotar las tareas en las diferentes posiciones de un tablero. Dependiendo de su ubicación, determinan un estado u otro. Los estados más habituales son pendiente, en curso y terminado, aunque también puede haber otros como validado o testado. El tablero es muy útil para compartir información y mostrar el estado de las tareas al resto de los usuarios. La ausencia de hitos temporales evita la ley de Parkinson, aunque a su ves podría provocar retrasos.
 
 ### **Enlaces de interés**
 [Epics](https://www.agilealliance.org/glossary/epic/)
