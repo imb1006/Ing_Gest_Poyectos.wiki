@@ -1,4 +1,4 @@
-``### **Resumen de contenidos**
+### **Resumen de contenidos**
 MEDICION Y ESTIMACIÓN AGIL
 
 No se mide el trabajo realizado, sino todo lo que queda. Puede ser una técnica difícil, ya que suelen aparecer imprevistos. Por ello Scrum utiliza puntos de historia. Estos puntos miden el tamaño relativo de las tareas comparándolas con otras ya realizadas, observando su complejidad. Por otra parte hace falta tener claras las diferencias entre tiempo ideal y tiempo real. El tiempo ideal sería el obtenido al realizar el trabajo en condiciones ideales.
@@ -54,6 +54,8 @@ Aunque las dos más empleadas son el gráfico burn down y la estimación de póq
   - En el eje X representa los días del sprint.
 El grafico se actualiza cada día cuando los desarrolladores estiman en la pila del sprint el esfuerzo pendiente para cada tarea.
  
+
+![](file:///C:/Users/MGA-ADMIN/Documents/Beatriz/Gesti%C3%B3n%20software/grafico.png)
 
 - Estimación de póquer: empleando una baraja con números en sucesión de Fibonacci, como en la ilustración.
  
