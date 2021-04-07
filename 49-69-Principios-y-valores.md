@@ -24,15 +24,18 @@ Valores que potencian los resultados de trabajar con principios ágiles:
 * Propósito común
 * Soporte directivo        
 
+    
 
 
 Scrum se desarrolla con personas comprometidas y con talento que adquieren distintos **ROLES**, entre los que se encuentran: 
 - Propietario del producto: representa al cliente y es el responsable de la pila del producto.
 - Desarrolladores: producen un incremento en cada interacción.
 - Scrum master: garantiza el funcionamiento de scrum moderando las reuniones   
+    
 
 
 Los **ARTEFACTOS** Pila de producto, Pila de sprint e Incremento facilitan el desarrollo de los principios ágiles de desarrollo interactivo e incremental, entrega de valor y operativa visible.    
+    
 
 
 **EVENTOS**, entre los que se encuentran:
@@ -41,6 +44,7 @@ Los **ARTEFACTOS** Pila de producto, Pila de sprint e Incremento facilitan el de
 - Scrum diario
 - Revisión del sprint
 - Retrospectiva del sprint   
+    
 
 
 Existen distintas **PRÁCTICAS PARA FLEXIBILIZAR SCRUM**, entre ellas: 
@@ -50,31 +54,24 @@ Existen distintas **PRÁCTICAS PARA FLEXIBILIZAR SCRUM**, entre ellas:
 - Estimación en la pared
 - Gráfico de producto o burn up
 - Diagrama de espina 
-- Diagrama de árbol
+- Diagrama de árbol    
+
 
 Aunque las dos más empleadas son el gráfico burn down y la estimación de póquer
 - Gráfico burn down: 
   - En el eje Y representa los puntos de trabajo que aún faltan por realizar. 
   - En el eje X representa los días del sprint.
-El grafico se actualiza cada día cuando los desarrolladores estiman en la pila del sprint el esfuerzo pendiente para cada tarea.    
+El grafico se actualiza cada día cuando los desarrolladores estiman en la pila del sprint el esfuerzo pendiente para cada tarea.   
 
 
- ![](https://lh3.googleusercontent.com/lHlcQLd7yQtLOdzwhln0pKi8CLoU5PHsXzRItl3SyIudYg_xDYdIeZuGbzSqnYrMZ9ZkQg=s164)
-
-- Estimación de póquer: empleando una baraja con números en sucesión de Fibonacci, como en la ilustración.
- 
-https://lh3.googleusercontent.com/7o51d76I-iBa-mPo6QnXDIbYRgxfgQMBel6etOOn7cDzAtVQuWadhnESNyeQnPGGssyPEQ=s157    
-
-  
+![](https://lh3.googleusercontent.com/-T_9jbsuxQpx4wI8VlVLCbstXMNtx1BZGPLNhE8FJtYwGCr7sYUVQ9bnBsPZy0qytVO5PA=s164)    
 
 
 
+- Estimación de póquer: empleando una baraja con números en sucesión de Fibonacci, como en la ilustración.   
 
 
-
-
-
-
+ ![](https://lh3.googleusercontent.com/7o51d76I-iBa-mPo6QnXDIbYRgxfgQMBel6etOOn7cDzAtVQuWadhnESNyeQnPGGssyPEQ=s157)        
 
 
 
