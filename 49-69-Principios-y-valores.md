@@ -25,6 +25,48 @@ Valores que potencian los resultados de trabajar con principios ágiles:
 * Soporte directivo
 
 
+Scrum se desarrolla con personas comprometidas y con talento que adquieren distintos roles, entre los que se encuentran: 
+•	Propietario del producto: representa al cliente y es el responsable de la pila del producto.
+•	Desarrolladores: producen un incremento en cada interacción.
+•	Scrum master: garantiza el funcionamiento de scrum moderando las reuniones
+
+Los artefactos Pila de producto, Pila de sprint e Incremento facilitan el desarrollo de los principios ágiles de desarrollo interactivo e incremental, entrega de valor y operativa visible.
+
+Eventos, entre los que se encuentran:
+•	Sprint
+•	Reunión de planificación del sprint
+•	Scrum diario
+•	Revisión del sprint
+•	Retrospectiva del sprint
+
+Existen distintas prácticas para flexibilizar scrum, entre ellas: 
+• Kanban
+• Trabajo en pareja
+• Técnicas a prueba de errores 
+• Estimación en la pared
+• Gráfico de producto o burn up
+• Diagrama de espina 
+• Diagrama de árbol
+
+Aunque las dos más empleadas son el gráfico burn down y la estimación de póquer
+• Gráfico burn down: 
+	• En el eje Y representa los puntos de trabajo que aún faltan por realizar. 
+• En el eje X representa los días del sprint.
+El grafico se actualiza cada día cuando los desarrolladores estiman en la pila del sprint el esfuerzo pendiente para cada tarea.
+ 
+
+• Estimación de póquer: empleando una baraja con números en sucesión de Fibonacci, como en la ilustración.
+ 
+
+
+
+
+
+
+
+
+
+
 ### **Glosario de términos**
 
 * **Epics:** historias de usuario de gran tamaño que se puede entregar como se define en una sola iteración o es lo suficientemente grande como para dividirse en historias de usuario más pequeñas. No existe una forma estándar para representarlos. _(Pág. 50)_
