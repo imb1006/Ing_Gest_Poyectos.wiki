@@ -51,7 +51,7 @@ Existen distintas **PRÁCTICAS PARA FLEXIBILIZAR SCRUM**, entre ellas:
 Aunque las dos más empleadas son el gráfico burn down y la estimación de póquer
 - Gráfico burn down: 
   - En el eje Y representa los puntos de trabajo que aún faltan por realizar. 
-  -En el eje X representa los días del sprint.
+  - En el eje X representa los días del sprint.
 El grafico se actualiza cada día cuando los desarrolladores estiman en la pila del sprint el esfuerzo pendiente para cada tarea.
  
 
