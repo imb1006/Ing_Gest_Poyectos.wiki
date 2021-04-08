@@ -95,6 +95,7 @@ El grafico se actualiza cada día cuando los desarrolladores estiman en la pila 
 
 ### **Diagrama conceptual**
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Artefactos.JPG)
+![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Eventos.PNG)
 
 
 ### **Preguntas de comprensión**
