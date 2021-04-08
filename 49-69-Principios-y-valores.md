@@ -94,8 +94,9 @@ El grafico se actualiza cada día cuando los desarrolladores estiman en la pila 
 
 
 ### **Diagrama conceptual**
-![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Artefactos.JPG)
+![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Artefactos.PNG)
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Eventos.PNG)
+![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/pr%C3%A1cticas%20para%20flexibilizar%20scrum.PNG)
 
 
 ### **Preguntas de comprensión**
