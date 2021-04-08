@@ -94,7 +94,7 @@ El grafico se actualiza cada día cuando los desarrolladores estiman en la pila 
 
 
 ### **Diagrama conceptual**
-
+https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Artefactos.JPG
 ### **Preguntas de comprensión**
 * **¿Qué son los "puntos de historia"?** <br>
 > Son unidades relativas que representan un valor que solo será relevante para los miembros del equipo. Permiten realizar una estimación de una tarea comparándola con una ya conocida y contrastar la dificultad que la tarea presenta para cada miembro del equipo. Además, permiten estimar la cantidad de trabajo a realizar. 
