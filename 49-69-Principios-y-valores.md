@@ -111,6 +111,15 @@ El grafico se actualiza cada día cuando los desarrolladores estiman en la pila 
 > El tiempo ideal trabaja con condiciones ideales, es decir, en un estado donde no haya distracciones y en un ambiente centrado y sin impedimentos. Mientras tanto, el tiempo real se refiere a la duración que mide el tiempo que se ha aplicado para llevar a cabo una tarea.
 * **¿Qué es Kanban?** <br>
 > Es una técnica que permite gestionar visualmente el flujo continuo de avance. Esta técnica permite anotar las tareas en las diferentes posiciones de un tablero. Dependiendo de su ubicación, determinan un estado u otro. Los estados más habituales son pendiente, en curso y terminado, aunque también puede haber otros como validado o testado. El tablero es muy útil para compartir información y mostrar el estado de las tareas al resto de los usuarios. La ausencia de hitos temporales evita la ley de Parkinson, aunque a su ves podría provocar retrasos.
+* **¿En qué consiste la técnica a prueba de errores?** <br>
+> Consiste en aplicar modos de trabajo que impiden la producción de errores. En el mundo de la programación ágil es habitual el ‘desarrollo guiado por pruebas’ o TDD (test driven development), que consiste en desarrollar primero las pruebas (tests) que el código debe pasar y después el código.
+* **¿Para qué se emplean las técnicas ‘a prueba de fallos’ poka-yoke?** <br>
+>1. Hacer imposible el error humano: un ejemplo son los enchufes diseñados
+para que no puedan ser acoplados de forma errónea.
+>2. Resaltar el error de forma evidente cuando se produce: como hacen los
+correctores ortográficos de los editores de texto, o los correctores
+sintácticos de programación.
+
 
 ### **Enlaces de interés**
 [Epics](https://www.agilealliance.org/glossary/epic/)
