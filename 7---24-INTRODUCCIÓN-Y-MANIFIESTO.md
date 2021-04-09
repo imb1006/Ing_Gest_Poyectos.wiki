@@ -3,10 +3,10 @@ La gestión predictiva (tesis) se basa en la planificación, cálculo de presupu
 Esto es teniendo en cuenta que la evolución del conocimiento sigue el patrón de tesis, antítesis y síntesis como confrontación de ambas, para la solución de problemas.<br>
 
 De la aplicación de la ingeniería de procesos surge ingeniería del software en la que, en primer lugar, predominó la idea de la necesidad de la calidad de procesos y cumplimiento de reglas establecidas para un resultado de calidad, pero que fue abandonada y suplantada por la convicción de que la persona que realiza el trabajo aporta un mayor valor a este. Así, y de la mano de profesionales del software, se plantearon los métodos ágiles como alternativa; estableciendo, además de doce principios, los cuatro postulados que conforman el manifiesto ágil y que priorizan:
-* individuos y su interacción sobre procesos y herramientas
-* software funcional sobre documentación exhaustiva
-* colaboración con el cliente sobre la negociación contractual
-* respuestas al cambio sobre el seguimiento de un plan <br>
+* Individuos y su interacción sobre procesos y herramientas
+* Software funcional sobre documentación exhaustiva
+* Colaboración con el cliente sobre la negociación contractual
+* Respuestas al cambio sobre el seguimiento de un plan <br>
 
 En concreto trataremos con Scrum, un modelo de desarrollo ágil caracterizado por equipos autónomos y autogestionados, estrategia de desarrollo incremental, calidad del producto basada en el conocimiento de las personas, y solapamiento de las fases del desarrollo. Scrum evoluciona y se redefine gracias a la participación de la comunidad de profesionales.<br>
 La aparición de los diferentes modelos de gestión de proyectos como la gestión predictiva y la evolutiva, se ha basado en tres conceptos fundamentales:
