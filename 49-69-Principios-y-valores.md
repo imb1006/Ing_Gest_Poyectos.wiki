@@ -94,6 +94,7 @@ El grafico se actualiza cada día cuando los desarrolladores estiman en la pila 
 
 
 ### **Diagrama conceptual**
+![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Medici%C3%B3n%20y%20estimaci%C3%B3n%20agil-Page-2.png)
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Medici%C3%B3n%20y%20estimaci%C3%B3n%20agil-Page-1.png)
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/artefactosbueno.PNG)
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/Eventos.PNG)
