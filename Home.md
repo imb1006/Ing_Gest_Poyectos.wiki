@@ -1,6 +1,6 @@
 Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
-**Nombre de los participantes y referencia al usuario de Github**
+**Nombre de los participantes y referencia al usuario de Github:**
 * Maider Murugarren - (@mmi1006)
 * Sara González - (@sgb1006)
 * Beatriz Amo - (@beatrizamonestares)
