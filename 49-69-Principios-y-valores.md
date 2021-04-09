@@ -107,6 +107,8 @@ El grafico se actualiza cada día cuando los desarrolladores estiman en la pila 
 >1. Dificultad (esfuerzo necesario para completar una historia según su definición).
 >2. Complejidad (depende si es una tarea sencilla o compleja).
 >3. Incertidumbre (posibles inconvenientes que no habían sido previstos de antemano).
+* **¿Qué diferencia hay entre tiempo real y tiempo ideal?* ** <br>
+El tiempo ideal trabaja con condiciones ideales, es decir, en un estado donde no haya distracciones y en un ambiente centrado y sin impedimentos. Mientras tanto, el tiempo real se refiere a la duración que mide el tiempo que se ha aplicado para llevar a cabo una tarea.
 * **¿Qué es Kanban?** <br>
 > Es una técnica que permite gestionar visualmente el flujo continuo de avance. Esta técnica permite anotar las tareas en las diferentes posiciones de un tablero. Dependiendo de su ubicación, determinan un estado u otro. Los estados más habituales son pendiente, en curso y terminado, aunque también puede haber otros como validado o testado. El tablero es muy útil para compartir información y mostrar el estado de las tareas al resto de los usuarios. La ausencia de hitos temporales evita la ley de Parkinson, aunque a su ves podría provocar retrasos.
 
