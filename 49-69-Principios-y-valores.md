@@ -130,3 +130,5 @@ sintácticos de programación.
 [Estimación Póker](https://www.agilealliance.org/glossary/poker/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'planning*20poker))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
 
 [Puntos de historia.](https://www.incentro.com/es-es/blog/stories/scrum-puntos-de-historia-como-funcionan/)
+
+[¿Qué es Kanban?](https://www.agilealliance.org/glossary/kanban/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'kanban))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
