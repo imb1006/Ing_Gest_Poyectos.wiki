@@ -70,4 +70,6 @@ La gestión predictiva tiene como propósito proporcionar resultados predecibles
 * [Manifiesto ágil](https://www.agilealliance.org/agile101/the-agile-manifesto/)
 * [12 Principios del Manifiesto Ágil](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/)
 * [¿Qué es el desarrollo Ágil?](https://www.agilealliance.org/agile101/)
+* [What is a Timebox?](https://www.agilealliance.org/glossary/timebox/)
+* [Why we all use Timeboxes](https://www.agilealliance.org/why-we-all-use-timeboxes/)
 
