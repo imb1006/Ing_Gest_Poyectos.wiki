@@ -32,6 +32,7 @@ La gestión predictiva tiene como propósito proporcionar resultados predecibles
 * **Timeboxing**: Técnica que basada en que todo “tiempo” en un proyecto debe tener un máximo, conocido por todas las personas del equipo._(Pág 20)_
 
 ### **Diagrama conceptual**
+![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/2021-03-11%20(2).png)
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/diagrama.PNG)
 ![](https://github.com/imb1006/Ing_Gest_Poyectos/blob/main/2021-03-16%20(2).png)
 
