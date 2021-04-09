@@ -7,7 +7,7 @@ Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad
 * Naiara Gadea Rodríguez Gómez - (@NaiaraGadea)
 * Nuria Martínez Queralt - (@NuriaMartinez)
 * Lucía Vítores López - (@LuciaVitores)
-* Vera García Díez - (@VeraGD)
+* Vera García Diez - (@VeraGD)
 * Inés Martos Barbero - (@imb1006)
 * Irene Gamazo Calvo - (@ireneGamazo)
 
