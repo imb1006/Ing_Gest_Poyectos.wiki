@@ -19,6 +19,8 @@ La gestión predictiva tiene como propósito proporcionar resultados predecibles
 
 
 ### **Glosario de términos**
+* **Ingeniería de proyectos**: principio básico de calidad desarrollado en los entornos de producción industrial, basado en la utilización de procesos de calidad para obtener un resultado de calidad.
+* **Gestión productiva**: consiste en revisar el cumplimiento de presupuestos y agendas.
 * **Feedback**: retroalimentación, mecanismo por el cual una parte de la salida de un sistema se redirige a la entrada. _(Pág. 13)_
 * **OOPSLA**: Conferencia anual de programación orientada a objetos, sistemas, lenguajes y aplicaciones. _(Pág. 17)_
 * **Pregaming**: fase que consiste en conceptualizar y analizar el desarrollo del diseño que especifica los patrones de proceso de las unidades de trabajo llamadas sprints. _(Pág. 17)_
